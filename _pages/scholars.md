@@ -874,7 +874,7 @@ toc: false
           <div class="sch-name">
             Hoàng Quân Đặng
             <span class="inline-icons">
-              <img src="/images/umkc.png" alt="UMKC logo" class="logo">
+              <img src="/images/UMKC.png" alt="UMKC logo" class="logo">
             </span>
           </div>
     
