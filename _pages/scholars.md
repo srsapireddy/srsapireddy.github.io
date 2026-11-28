@@ -866,6 +866,45 @@ toc: false
       </div>
     </div>
 
+        <div class="sch-card current">
+      <div class="sch-header">
+        <img src="/images/place.jpg" alt="Hoàng Quân Đặng" class="sch-photo">
+    
+        <div class="sch-title">
+          <div class="sch-name">
+            Hoàng Quân Đặng
+            <span class="inline-icons">
+              <img src="/images/umkc.png" alt="UMKC logo" class="logo">
+            </span>
+          </div>
+    
+          <div class="sch-sub">
+            University of Missouri–Kansas City (UMKC)
+          </div>
+    
+          <div class="pills">
+            <span class="pill role-current">Current</span>
+            <span class="pill tag">Analog Circuit Design</span>
+            <span class="pill tag">Biomedical Instrumentation</span>
+          </div>
+    
+          <div class="sch-sec">Research interests</div>
+          <ul class="sch-list">
+            <li>Low-noise analog front-end design</li>
+            <li>Wearable optical sensing</li>
+          </ul>
+    
+          <div class="sch-sec">Active research project</div>
+          <ul class="sch-list">
+            <li>
+              Designing and simulating a photoplethysmography (PPG) analog
+              front end for wearable heart-rate monitoring.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
   </div>
 </div>
 
