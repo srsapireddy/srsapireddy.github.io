@@ -832,6 +832,40 @@ toc: false
       </div>
     </div>
 
+        <div class="sch-card current">
+      <div class="sch-header">
+        <img src="/images/place.jpg" alt="Srivanth Parsi" class="sch-photo">
+    
+        <div class="sch-title">
+          <div class="sch-name">Srivanth Parsi</div>
+    
+          <div class="sch-sub">
+            Normal Community High School — High School Research Intern
+          </div>
+    
+          <div class="pills">
+            <span class="pill role-current">Current</span>
+            <span class="pill tag">RF Signal Processing</span>
+            <span class="pill tag">Modulation Classification</span>
+          </div>
+    
+          <div class="sch-sec">Research interests</div>
+          <ul class="sch-list">
+            <li>Digital signal processing and RF communications</li>
+            <li>Machine learning for radio signal classification</li>
+          </ul>
+    
+          <div class="sch-sec">Active research project</div>
+          <ul class="sch-list">
+            <li>
+              Evaluating how signal duration and noise affect the classification
+              of AM, DSB, and SSB signals using the R-value feature.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
   </div>
 </div>
 
