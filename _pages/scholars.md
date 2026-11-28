@@ -773,7 +773,7 @@ toc: false
           </div>
 
           <div class="sch-sub">
-            UMKC — B.S. Mechanical Engineering (Present)
+            ISU - B.S. Mechanical Engineering (Present)
           </div>
 
           <div class="pills">
@@ -809,7 +809,7 @@ toc: false
           </div>
 
           <div class="sch-sub">
-            UMKC — B.S. Mechanical Engineering (Present)
+            ISU - B.S. Mechanical Engineering (Present)
           </div>
 
           <div class="pills">
