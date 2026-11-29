@@ -852,7 +852,7 @@ author_profile: true
       
         <div class="pub-mentorship">
           <strong>High School Research Mentorship</strong> ·
-          Srivanth Parsi (first author), mentored by Srinivas Rahul Sapireddy
+          Srivanth Parsi, Normal Community High School, Normal, IL, USA
         </div>
       
         <div class="pub-venue">
