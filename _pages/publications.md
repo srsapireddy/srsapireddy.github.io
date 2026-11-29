@@ -856,19 +856,27 @@ author_profile: true
         <div class="pub-top">
           <span class="pub-year">2027</span>
           <span class="pub-type">IEEE Conference</span>
-          <span class="pub-award">Under Review</span>
+          <span class="pub-award">Accepted</span>
         </div>
+      
         <div class="pub-title">
           Rethinking R: Observation Duration and Robustness in Lightweight RF Modulation Classification
         </div>
+      
         <div class="pub-authors">
           Srivanth Parsi and Srinivas Rahul Sapireddy
         </div>
+      
+        <div class="pub-mentorship">
+          <strong>High School Research Mentorship</strong> ·
+          Srivanth Parsi (first author), mentored by Srinivas Rahul Sapireddy
+        </div>
+      
         <div class="pub-venue">
-          2027 IEEE 17th Annual Computing and Communication Workshop and Conference (CCWC)
+          2027 IEEE 17th Annual Computing and Communication Workshop and Conference (CCWC),
+          Las Vegas, Nevada, USA, January 2027.
         </div>
       </div>
-    </div>
   
     <div class="year-section" data-year-section="2026">
   <div class="year-header">
