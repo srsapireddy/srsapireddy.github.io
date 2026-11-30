@@ -839,7 +839,7 @@ author_profile: true
         <div class="pub-top">
           <span class="pub-year">2027</span>
           <span class="pub-type">IEEE Conference</span>
-          <span class="pub-award">Accepted</span>
+          <span class="pub-award">Accepted for publication</span>
         </div>
       
         <div class="pub-title">
@@ -865,7 +865,7 @@ author_profile: true
         <div class="pub-top">
           <span class="pub-year">2027</span>
           <span class="pub-type">IEEE Conference</span>
-          <span class="pub-award">Under Review</span>
+          <span class="pub-award">Accepted for publication/span>
         </div>
         <div class="pub-title">
           From Waves to Parameters: Broadband Characterization of a Coaxial Link for Sub-6 GHz Wireless Testbeds
@@ -874,7 +874,8 @@ author_profile: true
           Srinivas Rahul Sapireddy, Sai Anirudh Godavarthi, and Juan Valderrama
         </div>
         <div class="pub-venue">
-          2027 IEEE 17th Annual Computing and Communication Workshop and Conference (CCWC)
+           2027 IEEE 17th Annual Computing and Communication Workshop and Conference (CCWC),
+          Las Vegas, Nevada, USA, January 2027.
         </div>
       </div>
     
