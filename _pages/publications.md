@@ -865,7 +865,7 @@ author_profile: true
         <div class="pub-top">
           <span class="pub-year">2027</span>
           <span class="pub-type">IEEE Conference</span>
-          <span class="pub-award">Accepted for publication/span>
+          <span class="pub-award">Accepted for publication</span>
         </div>
         <div class="pub-title">
           From Waves to Parameters: Broadband Characterization of a Coaxial Link for Sub-6 GHz Wireless Testbeds
