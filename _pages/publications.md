@@ -835,6 +835,26 @@ author_profile: true
         <div class="year-pill">2 submissions</div>
       </div>
 
+        <div class="publication-card" data-type="conference">
+        <div class="pub-top">
+          <span class="pub-year">2027</span>
+          <span class="pub-type">IEEE Conference</span>
+          <span class="pub-award">To Be Submitted</span>
+        </div>
+      
+        <div class="pub-title">
+          Evaluating Prompting Strategies for Generative AI in K–12 Engineering Education: Accuracy, Readability, and Conceptual Quality
+        </div>
+      
+        <div class="pub-authors">
+          Srinivas Rahul Sapireddy and Pallavi Zambare
+        </div>
+      
+        <div class="pub-venue">
+          17th IEEE Integrated STEM Education Conference, Johns Hopkins University, Baltimore, Maryland, USA, March 13, 2027.
+        </div>
+      </div>
+
             <div class="publication-card" data-type="conference">
         <div class="pub-top">
           <span class="pub-year">2027</span>
