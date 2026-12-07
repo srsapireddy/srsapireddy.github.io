@@ -883,6 +883,22 @@ author_profile: true
         </div>
 
         <div class="service-card research">
+          <h4>FIREbird Grant Application</h4>
+          <p class="meta"><strong>Role:</strong> Faculty Mentor</p>
+          <p class="meta"><strong>Status:</strong> Submitted by Student</p>
+          <p><strong>Focus:</strong> Benchmarking deep learning models for RF modulation classification on the Jetson Nano.</p>
+          <span class="pill pending">Decision Pending</span>
+        </div>
+        
+        <div class="service-card research">
+          <h4>BirdFeeder Grant Application</h4>
+          <p class="meta"><strong>Role:</strong> Faculty Mentor</p>
+          <p class="meta"><strong>Status:</strong> Submitted by Student</p>
+          <p><strong>Focus:</strong> Student-led research at Illinois State University.</p>
+          <span class="pill pending">Decision Pending</span>
+        </div>
+
+        <div class="service-card research">
           <h4>NVIDIA Academic Grant Proposal</h4>
           <p class="meta"><strong>Role:</strong> Principal Investigator</p>
           <p class="meta"><strong>Status:</strong> In Preparation</p>
