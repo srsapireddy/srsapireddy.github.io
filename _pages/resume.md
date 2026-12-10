@@ -665,7 +665,7 @@ table.resume-table {
         <tbody>
           <tr>
             <td>M.S. in Management (iMSM)</td>
-            <td>University of Illinois Urbana-Champaign <img src="/images/UIUC.png" alt="University of Illinois Urbana-Champaign Logo" class="logo"></td>
+            <td>University of Illinois Urbana-Champaign <img src="/images/UIUC.jpg" alt="University of Illinois Urbana-Champaign Logo" class="logo"></td>
             <td>Spring 2026 - Present</td>
           </tr>
           <tr>
