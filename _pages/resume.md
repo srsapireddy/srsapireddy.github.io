@@ -664,6 +664,11 @@ table.resume-table {
         </thead>
         <tbody>
           <tr>
+            <td>M.S. in Management (iMSM)</td>
+            <td>University of Illinois Urbana-Champaign <img src="/images/UIUC.png" alt="University of Illinois Urbana-Champaign Logo" class="logo"></td>
+            <td>Spring 2026 - Present</td>
+          </tr>
+          <tr>
             <td>Ph.D. in Electrical and Computer Engineering</td>
             <td>University of Missouri-Kansas City <img src="/images/UMKC.png" alt="UMKC Logo" class="logo"></td>
             <td>09/2021 - 07/2025</td>
