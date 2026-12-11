@@ -899,9 +899,9 @@ author_profile: true
         </div>
       </div>
 
-      <div class="year-section" data-year-section="2025">
+      <div class="year-section" data-year-section="2026">
       <div class="year-header">
-        <div class="year-title">📅 2025 Publications</div>
+        <div class="year-title">📅 2026 Publications</div>
         <div class="year-pill">6 publications</div>
       </div>
 
