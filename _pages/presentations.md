@@ -717,6 +717,31 @@ author_profile: true
 
       <div class="presentation-grid">
 
+        <div class="presentation-card" onclick="openPresentation('/publications/srivanth.pdf')">
+          <div class="presentation-thumb">
+            <img src="/images/srivanth.png" alt="Srivanth Parsi - NCHS Internship Final Presentation">
+            <div class="pres-badge">Research Mentorship</div>
+            <div class="pres-year">2026</div>
+          </div>
+        
+          <div class="presentation-body">
+            <h4>NCHS Research Internship – Final Presentation</h4>
+            <p>
+              Final research internship presentation by Srivanth Parsi, a student at 
+              Normal Community High School (NCHS), under my mentorship through the 
+              Department of Electrical Engineering at Illinois State University.
+              Presented on December 15, 2026.
+            </p>
+        
+            <div class="pres-tags">
+              <span>Research Internship</span>
+              <span>RF Signal Classification</span>
+              <span>Machine Learning</span>
+              <span>Student Mentorship</span>
+            </div>
+          </div>
+      </div>
+
         <div class="presentation-card" onclick="openPresentation('/publications/Chiddix_K12_Speaker_Demo_PPT_2026.pdf')">
           <div class="presentation-thumb">
             <img src="/images/Chiddix_K12_Speaker_Demo_2026.png" alt="Chiddix K-12 Speaker Demo Presentation 2026">
