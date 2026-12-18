@@ -189,7 +189,7 @@ author_profile: true
       <div class="r-detail">
         <div class="r-media-column">
           <figure class="r-figure">
-            <div class="r-photo"><img src="/images/research/rf-signal-intelligence.png" alt="Software-defined radio instrumentation and spectrum analysis on an electronics bench" loading="lazy" decoding="async"></div>
+            <div class="r-photo"><img src="/images/rf-signal-intelligence.png" alt="Software-defined radio instrumentation and spectrum analysis on an electronics bench" loading="lazy" decoding="async"></div>
             <figcaption>Illustrative research imagery · not a photograph of my laboratory or experimental results.</figcaption>
           </figure>
           <h3 class="r-subheading">Research directions</h3>
