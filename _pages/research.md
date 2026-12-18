@@ -76,9 +76,27 @@ author_profile: true
 .r-detail{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,295px),1fr));gap:1.15rem;align-items:start}
 .r-media-column,.r-papers{min-width:0}
 .r-figure{margin:0 0 .95rem}
-.r-photo{position:relative;aspect-ratio:1.6;overflow:hidden;border-radius:13px;background:#e7f0fc}
-.r-photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s ease-out}
-.r-photo:hover img{transform:scale(1.035)}
+.r-photo {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: 13px;
+  background: #e7f0fc;
+}
+
+.r-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.4s ease-out;
+}
+
+.r-photo:hover img {
+  transform: scale(1.035);
+}
 .r-figure figcaption{margin-top:.42rem;color:var(--muted);font-size:.68rem;line-height:1.45}
 .r-subheading{font-size:.94rem!important;font-weight:830;line-height:1.35;margin:0 0 .5rem!important;letter-spacing:-.01em}
 .r-directions{list-style:none!important;padding:0!important;margin:0 0 .8rem!important}
