@@ -727,10 +727,7 @@ author_profile: true
           <div class="presentation-body">
             <h4>NCHS Research Internship – Final Presentation</h4>
             <p>
-              Final research internship presentation by Srivanth Parsi, a student at 
-              Normal Community High School (NCHS), under my mentorship through the 
-              Department of Electrical Engineering at Illinois State University.
-              Presented on December 15, 2026.
+             NCHS research intern Srivanth Parsi’s final presentation under my mentorship at ISU, December 15, 2026.
             </p>
         
             <div class="pres-tags">
