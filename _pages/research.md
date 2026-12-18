@@ -7,6 +7,28 @@ author_profile: true
 
 <style>
 
+/* Uniform research image dimensions */
+.research-wrap .r-photo {
+  position: relative !important;
+  width: 100% !important;
+  height: 250px !important;
+  aspect-ratio: unset !important;
+  overflow: hidden !important;
+  border-radius: 13px;
+}
+
+.research-wrap .r-photo img {
+  position: absolute !important;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  margin: 0 !important;
+}
+  
 .research-wrap{
   --blue:#1a73e8; --blue2:#0b5bd3; --isu:#DC143C; --navy:#0b1f44;
   --ink:#20304a; --muted:#5f6e82; --border:rgba(26,115,232,.17);
