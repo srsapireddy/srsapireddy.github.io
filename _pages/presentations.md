@@ -735,8 +735,6 @@ author_profile: true
         
             <div class="pres-tags">
               <span>Research Internship</span>
-              <span>RF Signal Classification</span>
-              <span>Machine Learning</span>
               <span>Student Mentorship</span>
             </div>
           </div>
