@@ -190,7 +190,6 @@ author_profile: true
         <div class="r-media-column">
           <figure class="r-figure">
             <div class="r-photo"><img src="/images/rf-signal-intelligence.png" alt="Software-defined radio instrumentation and spectrum analysis on an electronics bench" loading="lazy" decoding="async"></div>
-            <figcaption>Illustrative research imagery · not a photograph of my laboratory or experimental results.</figcaption>
           </figure>
           <h3 class="r-subheading">Research directions</h3>
           <ul class="r-directions"><li>Resource-efficient feature extraction and classification</li><li>Observation-duration and interference-aware evaluation</li><li>Hardware-aware benchmarking of RF classifiers</li></ul>
@@ -243,7 +242,6 @@ author_profile: true
         <div class="r-media-column">
           <figure class="r-figure">
             <div class="r-photo"><img src="/images/hardware-aware-ai.png" alt="Close-up of a processor and embedded AI circuit board" loading="lazy" decoding="async"></div>
-            <figcaption>Illustrative research imagery · not a photograph of my laboratory or experimental results.</figcaption>
           </figure>
           <h3 class="r-subheading">Research directions</h3>
           <ul class="r-directions"><li>Hardware-friendly activation approximations</li><li>Model efficiency under resource and deployment constraints</li><li>Intelligent computing and architecture-level co-design</li></ul>
@@ -286,7 +284,6 @@ author_profile: true
         <div class="r-media-column">
           <figure class="r-figure">
             <div class="r-photo"><img src="/images/circuits-wireless-hardware.png" alt="Precision RF cables and circuit hardware on a laboratory test bench" loading="lazy" decoding="async"></div>
-            <figcaption>Illustrative research imagery · not a photograph of my laboratory or experimental results.</figcaption>
           </figure>
           <h3 class="r-subheading">Research directions</h3>
           <ul class="r-directions"><li>Broadband characterization of RF components and testbeds</li><li>Resource-efficient circuit and memory architectures</li><li>Connecting physical measurements with system design</li></ul>
@@ -334,7 +331,6 @@ author_profile: true
         <div class="r-media-column">
           <figure class="r-figure">
             <div class="r-photo"><img src="/images/secure-intelligent-systems.png" alt="Networked IoT hardware and an illustrative analysis display" loading="lazy" decoding="async"></div>
-            <figcaption>Illustrative research imagery · not a photograph of my laboratory or experimental results.</figcaption>
           </figure>
           <h3 class="r-subheading">Research directions</h3>
           <ul class="r-directions"><li>Signal-inspired methods for cyber awareness</li><li>Robustness of learning-based detectors</li><li>Transfer of signal-processing insights across domains</li></ul>
