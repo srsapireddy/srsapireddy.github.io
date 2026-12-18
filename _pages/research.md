@@ -157,7 +157,7 @@ author_profile: true
       </div>
     </div>
     <div>
-      <div class="r-mosaic" aria-label="Illustrative imagery of four research themes"><div><img src="/images/rf-signal-intelligence.png" alt="Software-defined radio instrumentation and spectrum analysis on an electronics bench" loading="eager" decoding="async"></div><div><img src="/images/hardware-aware-ai.png" alt="Close-up of a processor and embedded AI circuit board" loading="eager" decoding="async"></div><div><img src="/assets/images/research/circuits-wireless-hardware.webp" alt="Precision RF cables and circuit hardware on a laboratory test bench" loading="eager" decoding="async"></div><div><img src="/assets/images/research/secure-intelligent-systems.webp" alt="Networked IoT hardware and an illustrative analysis display" loading="eager" decoding="async"></div></div>
+      <div class="r-mosaic" aria-label="Illustrative imagery of four research themes"><div><img src="/images/rf-signal-intelligence.png" alt="Software-defined radio instrumentation and spectrum analysis on an electronics bench" loading="eager" decoding="async"></div><div><img src="/images/hardware-aware-ai.png" alt="Close-up of a processor and embedded AI circuit board" loading="eager" decoding="async"></div><div><img src="/images/circuits-wireless-hardware.png" alt="Precision RF cables and circuit hardware on a laboratory test bench" loading="eager" decoding="async"></div><div><img src="/assets/images/research/secure-intelligent-systems.webp" alt="Networked IoT hardware and an illustrative analysis display" loading="eager" decoding="async"></div></div>
       <div class="r-mosaic-caption">Illustrative imagery of the research themes</div>
     </div>
   </header>
@@ -285,7 +285,7 @@ author_profile: true
       <div class="r-detail">
         <div class="r-media-column">
           <figure class="r-figure">
-            <div class="r-photo"><img src="/assets/images/research/circuits-wireless-hardware.webp" alt="Precision RF cables and circuit hardware on a laboratory test bench" loading="lazy" decoding="async"></div>
+            <div class="r-photo"><img src="/images/circuits-wireless-hardware.png" alt="Precision RF cables and circuit hardware on a laboratory test bench" loading="lazy" decoding="async"></div>
             <figcaption>Illustrative research imagery · not a photograph of my laboratory or experimental results.</figcaption>
           </figure>
           <h3 class="r-subheading">Research directions</h3>
