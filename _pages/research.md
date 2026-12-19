@@ -377,7 +377,25 @@ author_profile: true
     </header>
     <div class="r-area-body">
       <p class="r-overview">This research explores the co-design of machine-learning algorithms and computing systems to reduce computational complexity while maintaining useful predictive performance. My work investigates piecewise and linear activation approximations, their effectiveness in recurrent neural networks, and messaging-based approaches to intelligent computing. These directions connect numerical approximation and model behavior with implementation cost, motivating efficient inference on resource-constrained platforms.</p>
-      <div class="r-tags"><span class="r-tag">Activation approximation</span><span class="r-tag">LSTM networks</span><span class="r-tag">Efficient inference</span><span class="r-tag">Algorithm–hardware co-design</span></div>
+      <div class="r-tags">
+  <div class="r-tag-track">
+
+    <div class="r-tag-group">
+      <span class="r-tag">Activation Approximation</span>
+      <span class="r-tag">LSTM Networks</span>
+      <span class="r-tag">Efficient Inference</span>
+      <span class="r-tag">Algorithm–Hardware Co-Design</span>
+    </div>
+
+    <div class="r-tag-group" aria-hidden="true">
+      <span class="r-tag">Activation Approximation</span>
+      <span class="r-tag">LSTM Networks</span>
+      <span class="r-tag">Efficient Inference</span>
+      <span class="r-tag">Algorithm–Hardware Co-Design</span>
+    </div>
+
+  </div>
+</div>
       <div class="r-detail">
         <div class="r-media-column">
           <figure class="r-figure">
@@ -419,7 +437,25 @@ author_profile: true
     </header>
     <div class="r-area-body">
       <p class="r-overview">My work in electrical and computer engineering spans circuit architectures, memory organization, and the characterization of wireless testbeds. This research connects circuit-level functionality and scalability with practical measurement of physical communication links. Related contributions include crosstalk polymorphic circuits, content-addressable memory architecture, analog amplifier design, and broadband characterization of coaxial links for sub-6 GHz wireless experiments. The broader objective is to develop a stronger bridge between physical hardware, measurement, and system-level performance.</p>
-      <div class="r-tags"><span class="r-tag">Circuit design</span><span class="r-tag">VLSI systems</span><span class="r-tag">Memory architecture</span><span class="r-tag">RF characterization</span></div>
+      <div class="r-tags">
+  <div class="r-tag-track">
+
+    <div class="r-tag-group">
+      <span class="r-tag">Circuit Design</span>
+      <span class="r-tag">VLSI Systems</span>
+      <span class="r-tag">Memory Architecture</span>
+      <span class="r-tag">RF Characterization</span>
+    </div>
+
+    <div class="r-tag-group" aria-hidden="true">
+      <span class="r-tag">Circuit Design</span>
+      <span class="r-tag">VLSI Systems</span>
+      <span class="r-tag">Memory Architecture</span>
+      <span class="r-tag">RF Characterization</span>
+    </div>
+
+  </div>
+</div>
       <div class="r-detail">
         <div class="r-media-column">
           <figure class="r-figure">
@@ -466,7 +502,25 @@ author_profile: true
     </header>
     <div class="r-area-body">
       <p class="r-overview">This research examines how methods from signal intelligence can be applied to information-rich systems beyond conventional RF classification. Work addresses cross-domain cyber awareness and the analysis and detection of adversarial examples in IoT networks using autoencoders. The broader research direction is to use meaningful representations, robust detection, and interpretable analysis to support reliable intelligent systems in networked environments.</p>
-      <div class="r-tags"><span class="r-tag">Cyber awareness</span><span class="r-tag">IoT security</span><span class="r-tag">Adversarial analysis</span><span class="r-tag">Anomaly detection</span></div>
+      <div class="r-tags">
+  <div class="r-tag-track">
+
+    <div class="r-tag-group">
+      <span class="r-tag">Cyber Awareness</span>
+      <span class="r-tag">IoT Security</span>
+      <span class="r-tag">Adversarial Analysis</span>
+      <span class="r-tag">Anomaly Detection</span>
+    </div>
+
+    <div class="r-tag-group" aria-hidden="true">
+      <span class="r-tag">Cyber Awareness</span>
+      <span class="r-tag">IoT Security</span>
+      <span class="r-tag">Adversarial Analysis</span>
+      <span class="r-tag">Anomaly Detection</span>
+    </div>
+
+  </div>
+</div>
       <div class="r-detail">
         <div class="r-media-column">
           <figure class="r-figure">
