@@ -182,6 +182,88 @@ author_profile: true
 @media(max-width:340px){.r-navigation{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.research-wrap,.research-wrap *{animation:none!important;transition:none!important}}
 
+/* Animated research keyword strip */
+.r-tags {
+  width: 100%;
+  overflow: hidden;
+  display: block;
+  padding: 12px 0;
+  border-radius: 12px;
+  background: linear-gradient(
+    90deg, #f0f6ff, #ffffff, #fff1f4
+  );
+}
+
+.r-tag-track {
+  display: flex;
+  width: max-content;
+  min-width: 200%;
+  animation: researchScroll 24s linear infinite;
+}
+
+.r-tag-group {
+  display: flex;
+  flex: 1 0 auto;
+  justify-content: space-around;
+  gap: 12px;
+  padding-right: 12px;
+}
+
+.r-tag {
+  white-space: nowrap;
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  font-weight: 750;
+  border: none;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+.r-tag:nth-child(4n+1) {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.r-tag:nth-child(4n+2) {
+  background: #ffe4e6;
+  color: #be123c;
+}
+
+.r-tag:nth-child(4n+3) {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+.r-tag:nth-child(4n+4) {
+  background: #ccfbf1;
+  color: #0f766e;
+}
+
+@keyframes researchScroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.r-tags:hover .r-tag-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .r-tag-track {
+    animation: none;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .r-tag-group {
+    flex-wrap: wrap;
+  }
+
+  .r-tag-group[aria-hidden="true"] {
+    display: none;
+  }
+}
+  
 </style>
 
 <div class="research-wrap" id="research-top">
@@ -225,7 +307,25 @@ author_profile: true
     </header>
     <div class="r-area-body">
       <p class="r-overview">My research investigates lightweight, interpretable methods for identifying radio-frequency signals under practical wireless conditions. Rather than relying exclusively on large neural networks, this work explores statistical properties of signal envelopes and resource-efficient feature representations, including R-value and bin-based approaches. The goal is to understand the relationship between observation duration, classification robustness, interference, and computational cost, and to translate signal-processing methods into practical low-power classifiers.</p>
-      <div class="r-tags"><span class="r-tag">Envelope statistics</span><span class="r-tag">R-value features</span><span class="r-tag">Lightweight classification</span><span class="r-tag">Signal robustness</span></div>
+      <div class="r-tags">
+  <div class="r-tag-track">
+
+    <div class="r-tag-group">
+      <span class="r-tag">Envelope Statistics</span>
+      <span class="r-tag">R-Value Features</span>
+      <span class="r-tag">Lightweight Classification</span>
+      <span class="r-tag">Signal Robustness</span>
+    </div>
+
+    <div class="r-tag-group" aria-hidden="true">
+      <span class="r-tag">Envelope Statistics</span>
+      <span class="r-tag">R-Value Features</span>
+      <span class="r-tag">Lightweight Classification</span>
+      <span class="r-tag">Signal Robustness</span>
+    </div>
+
+  </div>
+</div>
       <div class="r-detail">
         <div class="r-media-column">
           <figure class="r-figure">
