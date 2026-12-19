@@ -292,6 +292,83 @@ author_profile: true
   color: #ffffff;
   border: 1px solid #ffffff;
 }
+
+/* Scrolling research navigation */
+.r-nav-viewport {
+  width: 100%;
+  overflow: hidden;
+  padding: 10px 0;
+}
+
+.research-wrap .r-navigation {
+  display: flex;
+  width: max-content;
+  min-width: 200%;
+  gap: 0;
+  animation: navScroll 28s linear infinite;
+}
+
+.r-nav-group {
+  display: flex;
+  flex: 1 0 auto;
+  gap: 14px;
+  padding-right: 14px;
+  justify-content: space-around;
+}
+
+.research-wrap .r-navcard {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  width: 220px;
+  min-height: 85px;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(206,17,38,0.2);
+  border-bottom: 3px solid #CE1126;
+  background: linear-gradient(135deg, #ffffff, #fff3f5);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+.research-wrap .r-nav-icon {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  background: #fbe4e8;
+  border-radius: 10px;
+}
+
+.research-wrap .r-nav-arrow {
+  display: none;
+}
+
+@keyframes navScroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.r-nav-viewport:hover .r-navigation,
+.r-nav-viewport:focus-within .r-navigation {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .research-wrap .r-navigation {
+    animation: none;
+    min-width: 0;
+    width: 100%;
+  }
+
+  .r-nav-group {
+    flex-wrap: wrap;
+  }
+
+  .r-nav-group[aria-hidden="true"] {
+    display: none;
+  }
+}
   
 </style>
 
@@ -319,13 +396,63 @@ author_profile: true
     <a href="https://doi.org/10.1109/RFCoN62306.2025.11085271" target="_blank" rel="noopener noreferrer">Read paper ↗</a>
   </aside>
 
-  <nav class="r-index" aria-label="Explore research areas">
-    <h2>Research areas</h2>
-    <div class="r-navigation"><a class="r-navcard" href="#rf-intelligence"><span class="r-nav-top"><span class="r-nav-icon" aria-hidden="true">📡</span><span class="r-nav-arrow" aria-hidden="true">↘</span></span><span class="r-nav-label">RF Signal Intelligence</span></a>
-<a class="r-navcard" href="#hardware-ai"><span class="r-nav-top"><span class="r-nav-icon" aria-hidden="true">🧠</span><span class="r-nav-arrow" aria-hidden="true">↘</span></span><span class="r-nav-label">Hardware-Aware AI</span></a>
-<a class="r-navcard" href="#circuits-hardware"><span class="r-nav-top"><span class="r-nav-icon" aria-hidden="true">⚙</span><span class="r-nav-arrow" aria-hidden="true">↘</span></span><span class="r-nav-label">Circuits &amp; Wireless Hardware</span></a>
-<a class="r-navcard" href="#secure-systems"><span class="r-nav-top"><span class="r-nav-icon" aria-hidden="true">🛡</span><span class="r-nav-arrow" aria-hidden="true">↘</span></span><span class="r-nav-label">Secure Intelligent Systems</span></a></div>
-  </nav>
+<nav class="r-index" aria-label="Explore research areas">
+  <h2>Research Areas</h2>
+
+  <div class="r-nav-viewport">
+    <div class="r-navigation">
+
+      <div class="r-nav-group">
+
+        <a class="r-navcard" href="#rf-intelligence">
+          <span class="r-nav-icon">📡</span>
+          <span class="r-nav-label">RF Signal Intelligence</span>
+        </a>
+
+        <a class="r-navcard" href="#hardware-ai">
+          <span class="r-nav-icon">🧠</span>
+          <span class="r-nav-label">Hardware-Aware AI</span>
+        </a>
+
+        <a class="r-navcard" href="#circuits-hardware">
+          <span class="r-nav-icon">⚙️</span>
+          <span class="r-nav-label">Circuits &amp; Wireless Hardware</span>
+        </a>
+
+        <a class="r-navcard" href="#secure-systems">
+          <span class="r-nav-icon">🛡️</span>
+          <span class="r-nav-label">Secure Intelligent Systems</span>
+        </a>
+
+      </div>
+
+      <div class="r-nav-group" aria-hidden="true">
+
+        <a class="r-navcard" href="#rf-intelligence" tabindex="-1">
+          <span class="r-nav-icon">📡</span>
+          <span class="r-nav-label">RF Signal Intelligence</span>
+        </a>
+
+        <a class="r-navcard" href="#hardware-ai" tabindex="-1">
+          <span class="r-nav-icon">🧠</span>
+          <span class="r-nav-label">Hardware-Aware AI</span>
+        </a>
+
+        <a class="r-navcard" href="#circuits-hardware" tabindex="-1">
+          <span class="r-nav-icon">⚙️</span>
+          <span class="r-nav-label">Circuits &amp; Wireless Hardware</span>
+        </a>
+
+        <a class="r-navcard" href="#secure-systems" tabindex="-1">
+          <span class="r-nav-icon">🛡️</span>
+          <span class="r-nav-label">Secure Intelligent Systems</span>
+        </a>
+
+      </div>
+
+    </div>
+  </div>
+</nav>
 
 
   <section class="r-area" id="rf-intelligence" aria-labelledby="rf-intelligence-title">
