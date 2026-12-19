@@ -263,6 +263,35 @@ author_profile: true
     display: none;
   }
 }
+
+.research-wrap .r-footer {
+  background: linear-gradient(135deg, #CE1126, #850C20);
+  border: none;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 6px 20px rgba(206,17,38,0.18);
+}
+
+.research-wrap .r-footer h2 {
+  color: #ffffff;
+  font-size: 1.3rem;
+}
+
+.research-wrap .r-footer p {
+  color: #fff5f5;
+}
+
+.research-wrap .r-footer .r-btn {
+  background: #ffffff;
+  color: #CE1126;
+  border: 1px solid #ffffff;
+}
+
+.research-wrap .r-footer .r-btn.secondary {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+}
   
 </style>
 
